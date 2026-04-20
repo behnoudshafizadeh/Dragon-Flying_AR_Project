@@ -1,5 +1,40 @@
 # Dragon Flying AR Game
 
+<div align="center">
+
+### 🐉 AR Dragon — Gameplay Preview
+
+![Dragon Flying AR Gameplay Demo](Dragon_Demo.gif)
+
+*Auto-playing preview — AR dragon controlled by joystick on a real Android device*
+
+---
+
+### 📹 Full Video — Click ▶ to Play / Pause
+
+<!-- ─────────────────────────────────────────────────────────────────
+     VIDEO PLAYER setup (one-time):
+     1. Go to your GitHub repo → open any Issue (don't submit it)
+     2. Drag Dragon_Video.mp4 into the comment text box
+     3. Wait for the CDN link to appear, e.g.:
+        https://github.com/user-attachments/assets/XXXX-XXXX-XXXX
+     4. Replace YOUR_VIDEO_CDN_URL_HERE (both places below) with it
+     5. Commit — the interactive player appears live on your page
+     ───────────────────────────────────────────────────────────────── -->
+
+<video src="YOUR_VIDEO_CDN_URL_HERE"
+       controls
+       width="720"
+       style="border-radius:12px; box-shadow:0 4px 24px rgba(0,0,0,0.4);">
+  <a href="YOUR_VIDEO_CDN_URL_HERE">▶ Download & Watch Gameplay Video</a>
+</video>
+
+*Full gameplay with audio — play, pause, seek, and fullscreen supported*
+
+</div>
+
+---
+
 ## 📱 Project Overview
 
 **Dragon Flying AR** is an augmented reality game built with Unity and AR Foundation that brings a magical dragon to life through your Android device's camera. Players control a flying dragon by pointing their device at a barcode reference image, which triggers AR image tracking to display and control an interactive dragon in the real world.
@@ -16,35 +51,6 @@ This is an advanced AR project showcasing image tracking, physics-based movement
 - **Multiplayer Ready**: Support for multiple dragons with the FourEvilDragonsHP system
 - **Mobile Optimized**: Fully built and tested on Android devices
 - **Immersive AR Experience**: Seamless integration of virtual dragon into real-world camera feed
-
----
-
-## 🎬 Video Demonstration
-
-### 📹 Dragon Flying AR - Gameplay Demo
-
-<div style="max-width: 100%; margin: 20px 0;">
-  <video width="100%" height="auto" controls controlsList="nodownload" style="border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); background: #000;">
-    <source src="./Dragon_Video.mp4" type="video/mp4">
-    Your browser does not support the video tag. <a href="./Dragon_Video.mp4">Download video here</a>
-  </video>
-</div>
-
-**What you'll see in this video:**
-- ✅ Real gameplay on actual Android mobile device
-- ✅ Dragon appearing when camera detects barcode reference image
-- ✅ On-screen joystick controls in action
-- ✅ AR image tracking in real-time
-- ✅ Smooth dragon movement and rotation
-- ✅ Complete AR game experience
-
-**Video Controls:**
-- **▶️ Play/Pause** - Click to play or pause
-- **⏱️ Progress Bar** - Drag to seek through video
-- **🔊 Volume** - Adjust sound level
-- **⛶ Fullscreen** - Watch in fullscreen mode
-
-*Video Duration: ~1 minute | Format: MP4*
 
 ---
 
